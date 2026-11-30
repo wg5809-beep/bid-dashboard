@@ -1,5 +1,5 @@
 {
- "award_count": 572,
+ "award_count": 573,
  "calls": {
   "kapt_bids": 1,
   "kapt_results": 6,
@@ -9,11 +9,11 @@
  },
  "errors": [],
  "new_awards": 1,
- "new_notices": 3,
- "new_plans": 1,
+ "new_notices": 0,
+ "new_plans": 0,
  "notice_count": 1326,
  "ok": true,
  "plan_count": 647,
- "run_at": "2026-11-30T11:45",
- "updated_notices": 1
+ "run_at": "2026-11-30T13:20",
+ "updated_notices": 0
 }

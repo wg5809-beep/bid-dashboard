@@ -10867,6 +10867,25 @@
    "winner": "한울회계법인",
    "winner_bizno": "4108538559",
    "winner_ceo": "신성섭"
+  },
+  {
+   "agency": "한국농어촌공사 농어촌자원개발원",
+   "amount": 5900000,
+   "awarded_at": "2026-11-30T00:00",
+   "interest": true,
+   "key": "public:R26BK01861066",
+   "notice_no": "R26BK01861066",
+   "notice_ord": "000",
+   "opened_at": "2026-11-30T13:00",
+   "participants": 1,
+   "planned_price": null,
+   "rate": null,
+   "region": "전남광주",
+   "title": "2026년 지역단위 농촌관광사업 성과공유회 행사 용역",
+   "track": "public",
+   "winner": "주식회사 티와이컴퍼니",
+   "winner_bizno": "4268600754",
+   "winner_ceo": "정태영"
   }
  ]
 }
