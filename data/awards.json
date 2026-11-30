@@ -10774,6 +10774,25 @@
    "winner_ceo": "정태영"
   },
   {
+   "agency": "충청남도 청양군",
+   "amount": 20915689,
+   "awarded_at": "2026-11-29T00:00",
+   "interest": false,
+   "key": "public:R26BK01847737",
+   "notice_no": "R26BK01847737",
+   "notice_ord": "000",
+   "opened_at": "2026-11-29T17:12",
+   "participants": 8,
+   "planned_price": null,
+   "rate": 88.004,
+   "region": "충남",
+   "title": "정산2농공단지 공공폐수처리시설 설치사업 건설공사 재해예방 기술지도용역",
+   "track": "public",
+   "winner": "주식회사 한국산업안전연구소",
+   "winner_bizno": "7788701874",
+   "winner_ceo": "오은호"
+  },
+  {
    "agency": "케이에이씨공항서비스(주)",
    "amount": 10752500,
    "awarded_at": "2026-11-24T00:00",

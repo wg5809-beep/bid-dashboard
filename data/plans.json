@@ -15961,7 +15961,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20942183",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01856322"
+   ],
    "order_ym": "2026-11",
    "parent_agency": "한국수출입은행",
    "plan_no": "R26DD20942183",
@@ -16035,7 +16037,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20942670",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01864205"
+   ],
    "order_ym": "2026-11",
    "parent_agency": "한국데이터산업진흥원",
    "plan_no": "R26DD20942670",
@@ -16564,6 +16568,30 @@
    "tel": "054-840-6136",
    "title": "안동시 먹거리통합지원센터 및 로컬푸드 직매장 설치 타당성조사 용역",
    "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20948924"
+  },
+  {
+   "agency": "국가아동권리보장원",
+   "agency_type": "기타공공기관",
+   "amount": 100000000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "제한경쟁",
+   "dept": "경영지원부",
+   "first_seen": "2026-11-30",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20950253",
+   "notice_nos": [],
+   "order_ym": "2026-11",
+   "parent_agency": "국가아동권리보장원",
+   "plan_no": "R26DD20950253",
+   "posted_at": "2026-11-30T10:26",
+   "procurement": "자체조달",
+   "region": "미분류",
+   "service": null,
+   "tel": "02-6454-8538",
+   "title": "입양기록관 건립 타당성 조사 및 기본계획 수립 연구용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20950253"
   }
  ]
 }
