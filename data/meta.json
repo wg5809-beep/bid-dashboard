@@ -7,13 +7,15 @@
   "nara_bids": 25,
   "nara_plans": 408
  },
- "errors": [],
- "new_awards": 1,
- "new_notices": 10,
- "new_plans": 5,
+ "errors": [
+  "nara_plans: nara_plans: HTTP_429 transient http error"
+ ],
+ "new_awards": 0,
+ "new_notices": 0,
+ "new_plans": 0,
  "notice_count": 1349,
- "ok": true,
+ "ok": false,
  "plan_count": 532,
- "run_at": "2026-12-01T18:58",
- "updated_notices": 3
+ "run_at": "2026-12-01T20:57",
+ "updated_notices": 0
 }
