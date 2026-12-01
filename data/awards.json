@@ -10886,6 +10886,44 @@
    "winner": "주식회사 티와이컴퍼니",
    "winner_bizno": "4268600754",
    "winner_ceo": "정태영"
+  },
+  {
+   "agency": "서울특별시 서울아리수본부",
+   "amount": 31000000,
+   "awarded_at": "2026-11-30T00:00",
+   "interest": false,
+   "key": "public:R26BK01861341",
+   "notice_no": "R26BK01861341",
+   "notice_ord": "002",
+   "opened_at": "2026-11-30T16:26",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "서울",
+   "title": "2026회계연도 수도사업특별회계 회계감사 용역",
+   "track": "public",
+   "winner": "삼덕회계법인",
+   "winner_bizno": "1028115564",
+   "winner_ceo": "김덕수"
+  },
+  {
+   "agency": "한국지역난방공사 서울중앙지사",
+   "amount": 8175700,
+   "awarded_at": "2026-12-01T00:00",
+   "interest": false,
+   "key": "public:R26BK01864383",
+   "notice_no": "R26BK01864383",
+   "notice_ord": "000",
+   "opened_at": "2026-11-30T14:27",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 88.237,
+   "region": "서울",
+   "title": "2026년도 매립가스 시설 PSM 자체감사 기술용역",
+   "track": "public",
+   "winner": "주식회사 라온안전",
+   "winner_bizno": "4168606125",
+   "winner_ceo": "차유미"
   }
  ]
 }
