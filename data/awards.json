@@ -10660,6 +10660,25 @@
    "winner_ceo": "안영기"
   },
   {
+   "agency": "현대중공업파워시스템(주)",
+   "amount": 220000000,
+   "awarded_at": "2026-12-01T00:00",
+   "interest": false,
+   "key": "public:R26BK01835666",
+   "notice_no": "R26BK01835666",
+   "notice_ord": "000",
+   "opened_at": "2026-12-01T13:22",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "미분류",
+   "title": "2026-3차 해외환경프로젝트 타당성조사 지원사업 - 알래스카 CCS 5,000TPD CO2 포집 흡수제 적용성 평가 기술용역",
+   "track": "public",
+   "winner": "한국전력공사",
+   "winner_bizno": "1208200052",
+   "winner_ceo": "김동철"
+  },
+  {
    "agency": "해양수산부 여수지방해양수산청",
    "amount": 708825000,
    "awarded_at": "2026-11-23T00:00",
