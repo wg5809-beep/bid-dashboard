@@ -8424,6 +8424,7 @@
    "interest_reason": null,
    "key": "plan:R26DD20902306",
    "notice_nos": [
+    "R26BK01872798",
     "R26BK01794003",
     "R26BK01842385"
    ],
@@ -9072,6 +9073,7 @@
    "interest_reason": null,
    "key": "plan:R26DD20906111",
    "notice_nos": [
+    "R26BK01872559",
     "R26BK01832013"
    ],
    "order_ym": "2027-01",
@@ -12244,7 +12246,8 @@
    "interest_reason": null,
    "key": "plan:R26DD20933864",
    "notice_nos": [
-    "R26BK01851381"
+    "R26BK01851381",
+    "R26BK01868360"
    ],
    "order_ym": "2026-11",
    "parent_agency": "인천광역시",
@@ -12320,6 +12323,7 @@
    "interest_reason": null,
    "key": "plan:R26DD20935486",
    "notice_nos": [
+    "R26BK01874474",
     "R26BK01839589"
    ],
    "order_ym": "2026-11",
@@ -12863,7 +12867,10 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20944906",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01874010",
+    "R26BK01874166"
+   ],
    "order_ym": "2026-11",
    "parent_agency": "현대힘스(주) 냉천1공장",
    "plan_no": "R26DD20944906",
@@ -13015,7 +13022,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20946605",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01859512"
+   ],
    "order_ym": "2026-12",
    "parent_agency": "인천국제공항공사",
    "plan_no": "R26DD20946605",
@@ -13087,7 +13096,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20947682",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01874754"
+   ],
    "order_ym": "2026-11",
    "parent_agency": "충청남도",
    "plan_no": "R26DD20947682",
@@ -13642,6 +13653,106 @@
    "tel": "062-715-2133",
    "title": "2026년도 전략연구사업 연구비 회계 정산",
    "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20953764"
+  },
+  {
+   "agency": "경기도 평택시",
+   "agency_type": "지방자치단체",
+   "amount": 67830000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "수의계약",
+   "dept": "체육진흥과",
+   "first_seen": "2026-12-03",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20955158",
+   "notice_nos": [
+    "R26BK01873474"
+   ],
+   "order_ym": "2026-12",
+   "parent_agency": "경기도",
+   "plan_no": "R26DD20955158",
+   "posted_at": "2026-12-02T14:47",
+   "procurement": "자체조달",
+   "region": "경기",
+   "service": null,
+   "tel": "031-8024-3281",
+   "title": "소사벌레포츠타운 리모델링 기본구상 및 타당성조사 용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20955158"
+  },
+  {
+   "agency": "대구경북과학기술원",
+   "agency_type": "기타기관",
+   "amount": 33100000,
+   "category": "target",
+   "changed_at": null,
+   "contract_method": "제한경쟁",
+   "dept": "총무구매팀",
+   "first_seen": "2026-12-03",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20955178",
+   "notice_nos": [
+    "R26BK01873478"
+   ],
+   "order_ym": "2026-12",
+   "parent_agency": "과학기술정보통신부",
+   "plan_no": "R26DD20955178",
+   "posted_at": "2026-12-02T14:53",
+   "procurement": "자체조달",
+   "region": "대구",
+   "service": "회계감사",
+   "tel": "053-785-1245",
+   "title": "2026년 회계연도 결산감사 용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20955178"
+  },
+  {
+   "agency": "포항공과대학교",
+   "agency_type": "교육기관",
+   "amount": 160000000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "일반경쟁",
+   "dept": "구매관재팀",
+   "first_seen": "2026-12-03",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20955603",
+   "notice_nos": [],
+   "order_ym": "2026-12",
+   "parent_agency": "포항공과대학교",
+   "plan_no": "R26DD20955603",
+   "posted_at": "2026-12-02T16:57",
+   "procurement": "자체조달",
+   "region": "경북",
+   "service": null,
+   "tel": "054-279-2466",
+   "title": "교비회계 전자증빙 시스템",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20955603"
+  },
+  {
+   "agency": "서울연구원",
+   "agency_type": "지자체 출자출연기관",
+   "amount": 22000000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "수의계약",
+   "dept": "재무팀",
+   "first_seen": "2026-12-03",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20955688",
+   "notice_nos": [],
+   "order_ym": "2026-12",
+   "parent_agency": "정부산하기관및위원회",
+   "plan_no": "R26DD20955688",
+   "posted_at": "2026-12-02T17:18",
+   "procurement": "자체조달",
+   "region": "서울",
+   "service": null,
+   "tel": "02-2149-1017",
+   "title": "회현동 행정복합타운 건립 민간투자사업의 재무 및 VFM 분석",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20955688"
   }
  ]
 }
