@@ -8,12 +8,12 @@
   "nara_plans": 408
  },
  "errors": [],
- "new_awards": 1,
- "new_notices": 25,
- "new_plans": 12,
+ "new_awards": 0,
+ "new_notices": 0,
+ "new_plans": 0,
  "notice_count": 1390,
  "ok": true,
  "plan_count": 548,
- "run_at": "2026-12-04T06:02",
- "updated_notices": 2
+ "run_at": "2026-12-04T07:10",
+ "updated_notices": 0
 }
