@@ -10983,6 +10983,25 @@
    "winner_ceo": "양원택"
   },
   {
+   "agency": "조달청 서울지방조달청",
+   "amount": 132500000,
+   "awarded_at": "2026-12-03T00:00",
+   "interest": false,
+   "key": "public:R26BK01869816",
+   "notice_no": "R26BK01869816",
+   "notice_ord": "000",
+   "opened_at": "2026-12-03T15:36",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 99.849,
+   "region": "서울",
+   "title": "군 책임운영기관 2026년 업무성과평가",
+   "track": "public",
+   "winner": "주식회사 한국능률협회플러스",
+   "winner_bizno": "7148102450",
+   "winner_ceo": "이립"
+  },
+  {
    "agency": "한국어촌어항공단",
    "amount": 13908000,
    "awarded_at": "2026-12-02T00:00",
