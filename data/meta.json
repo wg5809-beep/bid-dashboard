@@ -10,12 +10,12 @@
  "errors": [
   "nara_plans: nara_plans: HTTP_429 transient http error"
  ],
- "new_awards": 1,
- "new_notices": 7,
+ "new_awards": 0,
+ "new_notices": 0,
  "new_plans": 0,
  "notice_count": 1397,
  "ok": false,
  "plan_count": 548,
- "run_at": "2026-12-04T19:41",
- "updated_notices": 2
+ "run_at": "2026-12-04T20:35",
+ "updated_notices": 0
 }
