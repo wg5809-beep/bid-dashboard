@@ -10945,6 +10945,25 @@
    "winner_ceo": "차유미"
   },
   {
+   "agency": "동아연필(주)",
+   "amount": 2200000,
+   "awarded_at": "2026-12-04T00:00",
+   "interest": false,
+   "key": "public:R26BK01866801",
+   "notice_no": "R26BK01866801",
+   "notice_ord": "000",
+   "opened_at": "2026-12-04T11:27",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "미분류",
+   "title": "동아연필(주)-2026년 스마트 생태공장 구축사업_정산 관련 검증",
+   "track": "public",
+   "winner": "상록회계법인",
+   "winner_bizno": "6818502667",
+   "winner_ceo": "이재성"
+  },
+  {
    "agency": "한국농어촌공사 전남지역본부 장흥지사",
    "amount": 8200000,
    "awarded_at": "2026-12-02T00:00",
