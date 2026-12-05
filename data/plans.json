@@ -11636,6 +11636,7 @@
    "interest_reason": null,
    "key": "plan:R26DD20926963",
    "notice_nos": [
+    "R26BK01879545",
     "R26BK01841349"
    ],
    "order_ym": "2026-11",
@@ -12724,7 +12725,8 @@
    "interest_reason": null,
    "key": "plan:R26DD20942542",
    "notice_nos": [
-    "R26BK01861415"
+    "R26BK01861415",
+    "R26BK01880251"
    ],
    "order_ym": "2026-12",
    "parent_agency": "경상남도",
@@ -13183,6 +13185,7 @@
    "interest_reason": null,
    "key": "plan:R26DD20948129",
    "notice_nos": [
+    "R26BK01879848",
     "R26BK01877861"
    ],
    "order_ym": "2026-11",
@@ -13386,7 +13389,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20950899",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01879739"
+   ],
    "order_ym": "2026-11",
    "parent_agency": "한국해외인프라도시개발지원공사",
    "plan_no": "R26DD20950899",
@@ -14066,6 +14071,106 @@
    "tel": "051-773-5140",
    "title": "2026회계연도 재무결산 및 2027회계연도 중간점검",
    "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20958274"
+  },
+  {
+   "agency": "(주)한국거래소",
+   "agency_type": "기타기관",
+   "amount": 33000000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "일반경쟁",
+   "dept": "경영관리부",
+   "first_seen": "2026-12-05",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20959116",
+   "notice_nos": [
+    "R26BK01880029"
+   ],
+   "order_ym": "2026-12",
+   "parent_agency": "(주)한국거래소",
+   "plan_no": "R26DD20959116",
+   "posted_at": "2026-12-04T13:03",
+   "procurement": "자체조달",
+   "region": "미분류",
+   "service": null,
+   "tel": "051-662-2185",
+   "title": "2027년도 한국거래소 펀드 성과평가 및 투자관리 용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20959116"
+  },
+  {
+   "agency": "부산광역시 부산진구",
+   "agency_type": "지방자치단체",
+   "amount": 31000000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "수의계약",
+   "dept": "건설과",
+   "first_seen": "2026-12-05",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20959701",
+   "notice_nos": [],
+   "order_ym": "2026-12",
+   "parent_agency": "부산광역시",
+   "plan_no": "R26DD20959701",
+   "posted_at": "2026-12-04T16:07",
+   "procurement": "자체조달",
+   "region": "부산",
+   "service": null,
+   "tel": "051-605-4682",
+   "title": "동천본류 비점오염 저감사업 도시정보시스템 DB구축 용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20959701"
+  },
+  {
+   "agency": "한국과학기술단체총연합회",
+   "agency_type": "기타기관",
+   "amount": 37000000,
+   "category": "target",
+   "changed_at": null,
+   "contract_method": "일반경쟁",
+   "dept": "경영지원부",
+   "first_seen": "2026-12-05",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20959937",
+   "notice_nos": [
+    "R26BK01881064"
+   ],
+   "order_ym": "2026-12",
+   "parent_agency": "한국과학기술단체총연합회",
+   "plan_no": "R26DD20959937",
+   "posted_at": "2026-12-04T17:09",
+   "procurement": "자체조달",
+   "region": "미분류",
+   "service": "사업비정산",
+   "tel": "02-3420-1234",
+   "title": "2026년도 과총 학술활동지원사업·재외과학기술자교류지원사업· 지역과학기술활동강화사업 회계정산",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20959937"
+  },
+  {
+   "agency": "한국화학연구원",
+   "agency_type": "기타기관",
+   "amount": 119400000,
+   "category": "target",
+   "changed_at": null,
+   "contract_method": "제한경쟁",
+   "dept": "구매자산실",
+   "first_seen": "2026-12-05",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20960015",
+   "notice_nos": [],
+   "order_ym": "2026-12",
+   "parent_agency": "한국화학연구원",
+   "plan_no": "R26DD20960015",
+   "posted_at": "2026-12-04T17:37",
+   "procurement": "중앙조달",
+   "region": "미분류",
+   "service": "사업비정산",
+   "tel": "042-860-7854",
+   "title": "2026~2027년 기본·전략연구사업 및 자체연구사업 연구비 위탁정산 용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20960015"
   }
  ]
 }
