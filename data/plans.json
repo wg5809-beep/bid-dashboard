@@ -12958,7 +12958,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20945803",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01882656"
+   ],
    "order_ym": "2026-12",
    "parent_agency": "국민건강보험공단",
    "plan_no": "R26DD20945803",
@@ -13339,7 +13341,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20950253",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01876800"
+   ],
    "order_ym": "2026-11",
    "parent_agency": "국가아동권리보장원",
    "plan_no": "R26DD20950253",
@@ -13489,7 +13493,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20952057",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01868082"
+   ],
    "order_ym": "2026-12",
    "parent_agency": "한국수출입은행",
    "plan_no": "R26DD20952057",
@@ -13611,7 +13617,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20953561",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01883250"
+   ],
    "order_ym": "2026-12",
    "parent_agency": "서울특별시",
    "plan_no": "R26DD20953561",
