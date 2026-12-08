@@ -1,23 +1,19 @@
 {
- "award_count": 584,
+ "award_count": 586,
  "calls": {
   "kapt_bids": 1,
   "kapt_results": 6,
   "nara_awards": 96,
-  "nara_bids": 1,
+  "nara_bids": 30,
   "nara_plans": 408
  },
- "errors": [
-  "nara_bids: nara_bids: HTTP_500 transient http error",
-  "kapt_bids: kapt_bids: HTTP_500 transient http error",
-  "nara_awards: nara_awards: HTTP_500 transient http error"
- ],
- "new_awards": 0,
- "new_notices": 0,
- "new_plans": 5,
- "notice_count": 1401,
- "ok": false,
+ "errors": [],
+ "new_awards": 2,
+ "new_notices": 22,
+ "new_plans": 0,
+ "notice_count": 1423,
+ "ok": true,
  "plan_count": 557,
- "run_at": "2026-12-08T16:09",
- "updated_notices": 0
+ "run_at": "2026-12-08T16:21",
+ "updated_notices": 1
 }

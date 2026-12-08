@@ -11040,6 +11040,25 @@
    "winner_ceo": "양원택"
   },
   {
+   "agency": "경상남도교육청",
+   "amount": 17834650,
+   "awarded_at": "2026-12-08T00:00",
+   "interest": false,
+   "key": "public:R26BK01868153",
+   "notice_no": "R26BK01868153",
+   "notice_ord": "000",
+   "opened_at": "2026-12-08T11:13",
+   "participants": 65,
+   "planned_price": null,
+   "rate": 90.032,
+   "region": "경남",
+   "title": "양덕초등학교 본관 및 별관 개축/리모델링 타당성 검토 용역",
+   "track": "public",
+   "winner": "대한정책전략연구소",
+   "winner_bizno": "2601403154",
+   "winner_ceo": "하수연"
+  },
+  {
    "agency": "조달청 서울지방조달청",
    "amount": 132500000,
    "awarded_at": "2026-12-03T00:00",
@@ -11076,6 +11095,25 @@
    "winner": "회계법인산",
    "winner_bizno": "8288803698",
    "winner_ceo": "주진환"
+  },
+  {
+   "agency": "(주)강원랜드",
+   "amount": 53749000,
+   "awarded_at": "2026-12-07T00:00",
+   "interest": false,
+   "key": "public:R26BK01871954",
+   "notice_no": "R26BK01871954",
+   "notice_ord": "000",
+   "opened_at": "2026-12-03T13:13",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 97.999,
+   "region": "강원",
+   "title": "감사 내부통제체계 고도화 용역",
+   "track": "public",
+   "winner": "주식회사 가람비즈",
+   "winner_bizno": "3678101309",
+   "winner_ceo": "신윤"
   },
   {
    "agency": "국립공원공단 치악산국립공원사무소",
