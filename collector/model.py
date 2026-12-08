@@ -142,6 +142,7 @@ class Meta:
     award_count: int
     plan_count: int = 0
     new_plans: int = 0
+    plans_checked_at: str = ""  # 발주계획을 마지막으로 성공 수집한 날(YYYY-MM-DD)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)

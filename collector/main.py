@@ -23,7 +23,7 @@ from collector.rules.service import classify_all
 from collector.sources import kapt_bids, kapt_results, nara_awards, nara_bids, nara_plans
 from collector.sources.client import DataGoClient, DataGoError, redact
 from collector.store.json_store import (
-    load_awards, load_notices, load_plans, save_awards, save_json, save_notices, save_plans,
+    load_awards, load_json, load_notices, load_plans, save_awards, save_json, save_notices, save_plans,
 )
 from collector.store.merge import apply_retention, attach_awards, merge_notices, merge_plans, prune_plans
 from collector.windows import month_windows
@@ -141,13 +141,47 @@ def _collect_plans(cfg: Config, client, existing: Mapping[str, Plan], now: datet
             rows = _guard(errors, nara_plans.SERVICE, nara_plans.fetch_plans, client, cfg, window, keyword, today) or []
             incoming += [plan for plan in rows if nara_plans.in_order_range(plan, now, cfg.plan_past_months)]
     merged, new_count = merge_plans(existing, incoming, complete=len(errors) == before)
+    return _tidy_plans(cfg, merged, now), new_count
+
+
+def _tidy_plans(cfg: Config, plans: Mapping[str, Plan], now: datetime) -> dict[str, Plan]:
     year, month = nara_plans.first_order_ym(now, cfg.plan_past_months)
-    return classify_all(prune_plans(merged, f"{year}-{month:02d}"), cfg), new_count
+    return classify_all(prune_plans(plans, f"{year}-{month:02d}"), cfg)
+
+
+def _last_plans_check(data_dir: Path) -> str:
+    """직전 meta의 발주계획 마지막 성공 수집일. 없거나 읽을 수 없으면 빈 문자열(→ 이번에 수집)."""
+    try:
+        return str(Meta.from_dict(load_json(data_dir / "meta.json", {})).plans_checked_at or "")
+    except (RuntimeError, ValueError, TypeError, AttributeError):
+        return ""
+
+
+def _plans_due(cfg: Config, last_checked: str, now: datetime, backfill: bool) -> bool:
+    if backfill or not last_checked:
+        return True
+    try:
+        last = datetime.strptime(last_checked, "%Y-%m-%d").date()
+    except ValueError:
+        return True
+    return (now.date() - last).days >= cfg.plan_interval_days
+
+
+def _refresh_plans(cfg: Config, client, data_dir: Path, now: datetime, backfill: bool, errors: list[str]):
+    """주기가 됐으면 발주계획을 다시 받고, 아니면 기존 것을 재분류만 한다 → (계획, 신규 수, 마지막 성공일)."""
+    existing = load_plans(data_dir / "plans.json")
+    last_checked = _last_plans_check(data_dir)
+    if not _plans_due(cfg, last_checked, now, backfill):
+        return _tidy_plans(cfg, existing, now), 0, last_checked
+    before = len(errors)
+    plans, new_count = _collect_plans(cfg, client, existing, now, errors)
+    return plans, new_count, (now.strftime("%Y-%m-%d") if len(errors) == before else last_checked)
 
 
 def run(cfg: Config, client, data_dir: Path, now: datetime, backfill: bool = False) -> Meta:
     errors: list[str] = []
     counts = {"new": 0, "updated": 0, "awards": 0, "notices": 0, "award_total": 0, "plans": 0, "new_plans": 0}
+    plans_checked_at = _last_plans_check(data_dir)
     try:
         notices = load_notices(data_dir / "notices.json")
         awards = load_awards(data_dir / "awards.json")
@@ -162,7 +196,7 @@ def run(cfg: Config, client, data_dir: Path, now: datetime, backfill: bool = Fal
         counts["notices"], counts["award_total"] = len(notices), len(awards)
         save_notices(data_dir / "notices.json", notices)
         save_awards(data_dir / "awards.json", awards)
-        plans, counts["new_plans"] = _collect_plans(cfg, client, load_plans(data_dir / "plans.json"), now, errors)
+        plans, counts["new_plans"], plans_checked_at = _refresh_plans(cfg, client, data_dir, now, backfill, errors)
         counts["plans"] = len(plans)
         save_plans(data_dir / "plans.json", plans)
     except Exception as exc:  # 어디서 실패해도 meta는 남긴다 (키는 가린다)
@@ -172,7 +206,7 @@ def run(cfg: Config, client, data_dir: Path, now: datetime, backfill: bool = Fal
         meta = Meta(run_at=now.strftime("%Y-%m-%dT%H:%M"), ok=not errors, calls=dict(getattr(client, "calls", {})),
                     new_notices=counts["new"], updated_notices=counts["updated"], new_awards=counts["awards"],
                     errors=tuple(dict.fromkeys(errors)), notice_count=counts["notices"], award_count=counts["award_total"],
-                    plan_count=counts["plans"], new_plans=counts["new_plans"])
+                    plan_count=counts["plans"], new_plans=counts["new_plans"], plans_checked_at=plans_checked_at)
         save_json(data_dir / "meta.json", meta.to_dict())
     return meta
 

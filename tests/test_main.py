@@ -282,3 +282,35 @@ def test_run_plan_failure_keeps_existing_plans_and_other_data(tmp_path):
     assert meta.ok is False and any("nara_plans" in e for e in meta.errors)
     assert set(load_plans(tmp_path / "plans.json")) == {"plan:R26DD20501968", "plan:R26DD20912432"}
     assert load_notices(tmp_path / "notices.json")
+
+
+def test_run_skips_plans_within_interval_and_keeps_existing(tmp_path):
+    run(CFG, FakeClient(full_table()), tmp_path, DAY1)
+    client = FakeClient(full_table({(nara_plans.SERVICE, nara_plans.OP_LIST): PLANS[:1]}))
+    meta = run(CFG, client, tmp_path, datetime(2026, 11, 8, 7, 0))  # 6일 뒤: 주기 안
+    assert "nara_plans" not in meta.calls
+    assert meta.ok is True and meta.plan_count == 2 and meta.plans_checked_at == "2026-11-02"
+    assert set(load_plans(tmp_path / "plans.json")) == {"plan:R26DD20501968", "plan:R26DD20912432"}
+
+
+def test_run_collects_plans_when_interval_elapsed(tmp_path):
+    run(CFG, FakeClient(full_table()), tmp_path, DAY1)
+    meta = run(CFG, FakeClient(full_table()), tmp_path, datetime(2026, 11, 9, 7, 0))  # 7일 뒤
+    assert meta.calls["nara_plans"] > 0 and meta.plans_checked_at == "2026-11-09"
+
+
+def test_run_backfill_always_collects_plans(tmp_path):
+    run(CFG, FakeClient(full_table()), tmp_path, DAY1)
+    meta = run(CFG, FakeClient(full_table()), tmp_path, datetime(2026, 11, 3, 7, 0), backfill=True)
+    assert meta.calls["nara_plans"] > 0 and meta.plans_checked_at == "2026-11-03"
+
+
+def test_run_plan_failure_keeps_last_checked_date_so_next_run_retries(tmp_path):
+    run(CFG, FakeClient(full_table()), tmp_path, DAY1)
+
+    def fail(params):
+        raise DataGoError("nara_plans", "22", "limit")
+    meta = run(CFG, FakeClient(full_table({(nara_plans.SERVICE, nara_plans.OP_LIST): fail})), tmp_path, DAY2)
+    assert meta.ok is False and meta.plans_checked_at == "2026-11-02"
+    meta = run(CFG, FakeClient(full_table()), tmp_path, datetime(2026, 11, 19, 7, 0))
+    assert meta.calls["nara_plans"] > 0 and meta.plans_checked_at == "2026-11-19"
