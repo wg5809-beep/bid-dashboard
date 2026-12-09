@@ -13958,7 +13958,9 @@
    "interest": false,
    "interest_reason": null,
    "key": "plan:R26DD20957864",
-   "notice_nos": [],
+   "notice_nos": [
+    "R26BK01882227"
+   ],
    "order_ym": "2026-12",
    "parent_agency": "경기도",
    "plan_no": "R26DD20957864",
@@ -14323,6 +14325,30 @@
    "tel": "061-780-2616",
    "title": "양정지구 개발사업 기본구상 및 사업타당성 조사용역",
    "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20963128"
+  },
+  {
+   "agency": "충청북도 제천시",
+   "agency_type": "지방자치단체",
+   "amount": 120000000,
+   "category": "other",
+   "changed_at": null,
+   "contract_method": "일반경쟁",
+   "dept": "관광과",
+   "first_seen": "2026-12-09",
+   "interest": false,
+   "interest_reason": null,
+   "key": "plan:R26DD20964336",
+   "notice_nos": [],
+   "order_ym": "2026-12",
+   "parent_agency": "충청북도",
+   "plan_no": "R26DD20964336",
+   "posted_at": "2026-12-08T17:35",
+   "procurement": "자체조달",
+   "region": "충북",
+   "service": null,
+   "tel": "043-641-6713",
+   "title": "박달재(옛길) 명소화 및 관광도로 조성사업 타당성 조사 및 기본계획수립 용역",
+   "url": "https://www.g2b.go.kr/link/PRPA015_01/single/?oderPlanNo=R26DD20964336"
   }
  ]
 }
