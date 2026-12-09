@@ -42895,7 +42895,7 @@
    "result_note": null,
    "service": "PA",
    "source_system": null,
-   "status": "open",
+   "status": "opened",
    "title": "2027년 국가유산청 원가계산 대행기관 선정",
    "track": "public",
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01857781&bidPbancOrd=002"
@@ -46381,7 +46381,7 @@
    "result_note": null,
    "service": null,
    "source_system": null,
-   "status": "open",
+   "status": "opened",
    "title": "2027년 원자력기금 원자력안전규제계정 자산운용 성과평가·위험관리 용역(수의시담)",
    "track": "public",
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01887598&bidPbancOrd=000"
@@ -46579,6 +46579,40 @@
    "title": "강화군 건설기계 공영주기장 타당성 조사 및 기본계획 수립 용역",
    "track": "public",
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01892082&bidPbancOrd=000"
+  },
+  {
+   "agency": "경기도 남양주시",
+   "agency_code": "3990000",
+   "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "budget": 65560000,
+   "category": "other",
+   "close_at": "2026-12-15T12:00",
+   "complex_name": null,
+   "contract_method": "수의계약",
+   "demand_agency": "경기도 남양주시",
+   "estimate": 59600000,
+   "first_seen": "2026-12-09",
+   "history": [],
+   "interest": false,
+   "interest_reason": null,
+   "key": "public:R26BK01892708",
+   "kind": "등록공고",
+   "last_seen": "2026-12-09",
+   "limit_regions": [
+    "경기도"
+   ],
+   "notice_no": "R26BK01892708",
+   "notice_ord": "000",
+   "open_at": "2026-12-15T13:00",
+   "posted_at": "2026-12-09T16:30",
+   "region": "경기",
+   "result_note": null,
+   "service": null,
+   "source_system": null,
+   "status": "open",
+   "title": "2027년 생활도로 미세먼지 저감사업 폐기물 위탁처리 용역(단가계약)",
+   "track": "public",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01892708&bidPbancOrd=000"
   }
  ]
 }
