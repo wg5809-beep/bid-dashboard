@@ -46545,6 +46545,40 @@
    "title": "나주 국제정원박람회 기본계획 및 타당성조사 용역(협상에 의한 계약)",
    "track": "public",
    "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01888877&bidPbancOrd=000"
+  },
+  {
+   "agency": "인천광역시 강화군",
+   "agency_code": "3570000",
+   "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+   "budget": 47760000,
+   "category": "other",
+   "close_at": "2026-12-16T10:00",
+   "complex_name": null,
+   "contract_method": "수의계약",
+   "demand_agency": "인천광역시 강화군",
+   "estimate": 43418182,
+   "first_seen": "2026-12-09",
+   "history": [],
+   "interest": false,
+   "interest_reason": null,
+   "key": "public:R26BK01892082",
+   "kind": "등록공고",
+   "last_seen": "2026-12-09",
+   "limit_regions": [
+    "인천광역시"
+   ],
+   "notice_no": "R26BK01892082",
+   "notice_ord": "000",
+   "open_at": "2026-12-16T11:00",
+   "posted_at": "2026-12-09T14:45",
+   "region": "인천",
+   "result_note": null,
+   "service": null,
+   "source_system": null,
+   "status": "open",
+   "title": "강화군 건설기계 공영주기장 타당성 조사 및 기본계획 수립 용역",
+   "track": "public",
+   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01892082&bidPbancOrd=000"
   }
  ]
 }
