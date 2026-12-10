@@ -1,19 +1,19 @@
 {
- "award_count": 586,
+ "award_count": 587,
  "calls": {
   "kapt_bids": 2,
   "kapt_results": 6,
   "nara_awards": 96,
-  "nara_bids": 33
+  "nara_bids": 35
  },
  "errors": [],
- "new_awards": 0,
- "new_notices": 1,
+ "new_awards": 1,
+ "new_notices": 7,
  "new_plans": 0,
- "notice_count": 1426,
+ "notice_count": 1433,
  "ok": true,
  "plan_count": 558,
  "plans_checked_at": "2026-12-09",
- "run_at": "2026-12-09T16:46",
+ "run_at": "2026-12-10T18:47",
  "updated_notices": 0
 }

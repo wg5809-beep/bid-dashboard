@@ -11133,6 +11133,25 @@
    "winner": "사단법인한국환경생태학회",
    "winner_bizno": "2048205485",
    "winner_ceo": "백운기"
+  },
+  {
+   "agency": "(재)우체국시설관리단",
+   "amount": 7207000,
+   "awarded_at": "2026-12-10T00:00",
+   "interest": false,
+   "key": "public:R26BK01888210",
+   "notice_no": "R26BK01888210",
+   "notice_ord": "000",
+   "opened_at": "2026-12-10T14:08",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "미분류",
+   "title": "포스트타워 중앙 지상8층 및 A코어 18~20층 사용료 감정평가 용역",
+   "track": "public",
+   "winner": "주식회사 대한감정평가법인",
+   "winner_bizno": "2208654666",
+   "winner_ceo": "연광철"
   }
  ]
 }
