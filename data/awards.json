@@ -11173,6 +11173,25 @@
    "winner_ceo": "이정숙"
   },
   {
+   "agency": "부산광역시 부산진구",
+   "amount": 26964508,
+   "awarded_at": "2026-12-14T00:00",
+   "interest": false,
+   "key": "public:R26BK01883852",
+   "notice_no": "R26BK01883852",
+   "notice_ord": "000",
+   "opened_at": "2026-12-11T13:20",
+   "participants": 18,
+   "planned_price": null,
+   "rate": 88.533,
+   "region": "부산",
+   "title": "동천본류 비점오염 저감사업 도시정보시스템 DB구축 용역",
+   "track": "public",
+   "winner": "(주)수이앤씨",
+   "winner_bizno": "7898102828",
+   "winner_ceo": "정수일"
+  },
+  {
    "agency": "경기도 여주시",
    "amount": 68298700,
    "awarded_at": "2026-12-11T00:00",
@@ -11209,6 +11228,25 @@
    "winner": "한국펀드평가 주식회사",
    "winner_bizno": "1018639200",
    "winner_ceo": "신동승"
+  },
+  {
+   "agency": "대구경북과학기술원",
+   "amount": 29216900,
+   "awarded_at": "2026-12-14T00:00",
+   "interest": false,
+   "key": "public:R26BK01887940",
+   "notice_no": "R26BK01887940",
+   "notice_ord": "000",
+   "opened_at": "2026-12-14T17:00",
+   "participants": 3,
+   "planned_price": null,
+   "rate": 92.949,
+   "region": "대구",
+   "title": "2026년 회계연도 결산감사 용역(재공고)",
+   "track": "public",
+   "winner": "회계법인하나로",
+   "winner_bizno": "3738700286",
+   "winner_ceo": "백경민"
   },
   {
    "agency": "(재)우체국시설관리단",
