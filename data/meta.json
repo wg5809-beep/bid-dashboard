@@ -4,16 +4,16 @@
   "kapt_bids": 1,
   "kapt_results": 6,
   "nara_awards": 96,
-  "nara_bids": 28
+  "nara_bids": 29
  },
  "errors": [],
- "new_awards": 2,
- "new_notices": 10,
+ "new_awards": 0,
+ "new_notices": 1,
  "new_plans": 0,
- "notice_count": 1457,
+ "notice_count": 1458,
  "ok": true,
  "plan_count": 558,
  "plans_checked_at": "2026-12-09",
- "run_at": "2026-12-14T18:33",
- "updated_notices": 1
+ "run_at": "2026-12-14T19:52",
+ "updated_notices": 0
 }
