@@ -11285,6 +11285,25 @@
    "winner": "회계법인산",
    "winner_bizno": "8288803698",
    "winner_ceo": "주진환"
+  },
+  {
+   "agency": "(재)한국원자력환경복원연구원",
+   "amount": 10000000,
+   "awarded_at": "2026-12-15T00:00",
+   "interest": false,
+   "key": "public:R26BK01902455",
+   "notice_no": "R26BK01902455",
+   "notice_ord": "000",
+   "opened_at": "2026-12-15T21:06",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "미분류",
+   "title": "FY2026 PA 결산 용역",
+   "track": "public",
+   "winner": "현대회계법인 부산지점",
+   "winner_bizno": "8758500565",
+   "winner_ceo": "김성완"
   }
  ]
 }
