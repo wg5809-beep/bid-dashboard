@@ -7,13 +7,13 @@
   "nara_bids": 28
  },
  "errors": [],
- "new_awards": 3,
- "new_notices": 11,
+ "new_awards": 0,
+ "new_notices": 0,
  "new_plans": 0,
  "notice_count": 1488,
  "ok": true,
  "plan_count": 583,
  "plans_checked_at": "2026-12-16",
- "run_at": "2026-12-16T18:31",
- "updated_notices": 2
+ "run_at": "2026-12-16T19:14",
+ "updated_notices": 0
 }
