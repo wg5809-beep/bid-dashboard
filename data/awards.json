@@ -11268,6 +11268,25 @@
    "winner_ceo": "연광철"
   },
   {
+   "agency": "서울특별시 강남구",
+   "amount": 12393700,
+   "awarded_at": "2026-12-16T00:00",
+   "interest": false,
+   "key": "public:R26BK01894118",
+   "notice_no": "R26BK01894118",
+   "notice_ord": "000",
+   "opened_at": "2026-12-16T11:15",
+   "participants": 59,
+   "planned_price": null,
+   "rate": 90.051,
+   "region": "서울",
+   "title": "도곡삼호아파트 재건축정비사업 회계감사 용역",
+   "track": "public",
+   "winner": "현대회계법인",
+   "winner_bizno": "2208726833",
+   "winner_ceo": "곽규백"
+  },
+  {
    "agency": "한국어촌어항공단",
    "amount": 14136000,
    "awarded_at": "2026-12-11T00:00",
@@ -11287,6 +11306,25 @@
    "winner_ceo": "주진환"
   },
   {
+   "agency": "대구광역시 달성군",
+   "amount": 49005000,
+   "awarded_at": "2026-12-16T00:00",
+   "interest": false,
+   "key": "public:R26BK01900604",
+   "notice_no": "R26BK01900604",
+   "notice_ord": "000",
+   "opened_at": "2026-12-16T15:21",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 90.0,
+   "region": "대구",
+   "title": "달성군 권역별 대표 광장 타당성 검토 및 대상지 조사 용역",
+   "track": "public",
+   "winner": "주식회사 소산이엔지",
+   "winner_bizno": "5738100787",
+   "winner_ceo": "김애니"
+  },
+  {
    "agency": "(재)한국원자력환경복원연구원",
    "amount": 10000000,
    "awarded_at": "2026-12-15T00:00",
@@ -11304,6 +11342,25 @@
    "winner": "현대회계법인 부산지점",
    "winner_bizno": "8758500565",
    "winner_ceo": "김성완"
+  },
+  {
+   "agency": "한국과학기술정보연구원",
+   "amount": 19400000,
+   "awarded_at": "2026-12-16T00:00",
+   "interest": false,
+   "key": "public:R26BK01905294",
+   "notice_no": "R26BK01905294",
+   "notice_ord": "000",
+   "opened_at": "2026-12-16T15:27",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "미분류",
+   "title": "2027년 퇴사자 연말정산 및 2027년 귀속 임직원 연말정산 용역",
+   "track": "public",
+   "winner": "금강회계법인",
+   "winner_bizno": "4538102614",
+   "winner_ceo": "박재형"
   }
  ]
 }
