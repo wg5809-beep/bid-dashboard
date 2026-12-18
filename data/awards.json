@@ -11306,6 +11306,25 @@
    "winner_ceo": "주진환"
   },
   {
+   "agency": "부산광역시교육청 명호고등학교",
+   "amount": 31445000,
+   "awarded_at": "2026-12-17T00:00",
+   "interest": false,
+   "key": "public:R26BK01897721",
+   "notice_no": "R26BK01897721",
+   "notice_ord": "000",
+   "opened_at": "2026-12-17T11:22",
+   "participants": 20,
+   "planned_price": null,
+   "rate": 88.26,
+   "region": "부산",
+   "title": "2026학년도 명호고등학교 고교학점제 학교공간조성 및 지능형 과학실 사업 폐기물 처리용역 공고",
+   "track": "public",
+   "winner": "주식회사 두승",
+   "winner_bizno": "6178173275",
+   "winner_ceo": "김경자"
+  },
+  {
    "agency": "대구광역시 달성군",
    "amount": 49005000,
    "awarded_at": "2026-12-16T00:00",
@@ -11323,6 +11342,25 @@
    "winner": "주식회사 소산이엔지",
    "winner_bizno": "5738100787",
    "winner_ceo": "김애니"
+  },
+  {
+   "agency": "행정중심복합도시건설청",
+   "amount": 21920000,
+   "awarded_at": "2026-12-17T00:00",
+   "interest": false,
+   "key": "public:R26BK01902107",
+   "notice_no": "R26BK01902107",
+   "notice_ord": "000",
+   "opened_at": "2026-12-16T17:01",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 99.64,
+   "region": "미분류",
+   "title": "2026회계연도 발생주의 복식부기 재무결산 용역",
+   "track": "public",
+   "winner": "회계법인 늘봄",
+   "winner_bizno": "1688702381",
+   "winner_ceo": "최경석"
   },
   {
    "agency": "(재)한국원자력환경복원연구원",
