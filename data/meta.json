@@ -8,12 +8,12 @@
  },
  "errors": [],
  "new_awards": 0,
- "new_notices": 1,
+ "new_notices": 2,
  "new_plans": 0,
- "notice_count": 1508,
+ "notice_count": 1510,
  "ok": true,
  "plan_count": 583,
  "plans_checked_at": "2026-12-16",
- "run_at": "2026-12-21T09:29",
- "updated_notices": 1
+ "run_at": "2026-12-21T11:23",
+ "updated_notices": 0
 }
