@@ -11534,6 +11534,25 @@
    "winner_ceo": "박진희"
   },
   {
+   "agency": "충청남도 청양군",
+   "amount": 83187600,
+   "awarded_at": "2026-12-23T00:00",
+   "interest": false,
+   "key": "public:R26BK01908254",
+   "notice_no": "R26BK01908254",
+   "notice_ord": "000",
+   "opened_at": "2026-12-23T16:22",
+   "participants": 4,
+   "planned_price": null,
+   "rate": 88.533,
+   "region": "충남",
+   "title": "2027년 정산다목적복지관 청소대행 용역",
+   "track": "public",
+   "winner": "주식회사미호건설",
+   "winner_bizno": "3108122948",
+   "winner_ceo": "김인경"
+  },
+  {
    "agency": "경상북도 경주시",
    "amount": 22167600,
    "awarded_at": "2026-12-23T00:00",
@@ -11646,6 +11665,25 @@
    "winner": "한울회계법인",
    "winner_bizno": "4108538559",
    "winner_ceo": "신성섭"
+  },
+  {
+   "agency": "한국어촌어항공단",
+   "amount": 12540000,
+   "awarded_at": "2026-12-23T00:00",
+   "interest": false,
+   "key": "public:R26BK01919791",
+   "notice_no": "R26BK01919791",
+   "notice_ord": "000",
+   "opened_at": "2026-12-23T16:18",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 95.0,
+   "region": "미분류",
+   "title": "「홍성군(어사항), 보령시(녹도항, 열호항) 어촌뉴딜사업」 회계검증 용역",
+   "track": "public",
+   "winner": "가율회계법인",
+   "winner_bizno": "1208719478",
+   "winner_ceo": "서용욱"
   }
  ]
 }
