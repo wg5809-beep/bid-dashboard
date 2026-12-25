@@ -11667,6 +11667,25 @@
    "winner_ceo": "신성섭"
   },
   {
+   "agency": "조달청 서울지방조달청",
+   "amount": 1792700000,
+   "awarded_at": "2026-12-24T00:00",
+   "interest": false,
+   "key": "public:R26BK01919597",
+   "notice_no": "R26BK01919597",
+   "notice_ord": "000",
+   "opened_at": "2026-12-24T13:33",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 100.0,
+   "region": "서울",
+   "title": "2027년 재외공관 회계행정시스템 운영관리 및 개선",
+   "track": "public",
+   "winner": "주식회사 시너지온",
+   "winner_bizno": "2348111716",
+   "winner_ceo": "김완호"
+  },
+  {
    "agency": "한국어촌어항공단",
    "amount": 12540000,
    "awarded_at": "2026-12-23T00:00",
