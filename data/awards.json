@@ -11743,6 +11743,25 @@
    "winner_ceo": "서용욱"
   },
   {
+   "agency": "울산광역시",
+   "amount": 490000000,
+   "awarded_at": "2026-12-30T00:00",
+   "interest": false,
+   "key": "public:R26BK01924779",
+   "notice_no": "R26BK01924779",
+   "notice_ord": "000",
+   "opened_at": "2026-12-28T13:20",
+   "participants": 1,
+   "planned_price": null,
+   "rate": 98.989,
+   "region": "울산",
+   "title": "(수의시담) 울산광역시 시내버스 공영제 도입 타당성 검토 연구용역",
+   "track": "public",
+   "winner": "재단법인 울산연구원",
+   "winner_bizno": "6108207897",
+   "winner_ceo": "편상훈"
+  },
+  {
    "agency": "(주)도화엔지니어링",
    "amount": 387200000,
    "awarded_at": "2026-12-30T00:00",
